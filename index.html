@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Heartfelt Rain - WebGL 2.0</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Outfit:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <canvas id="canvas"></canvas>
+    
+    <div class="ui-panel">
+        <h1>Heartfelt Rain</h1>
+        <p>WebGL 2.0 Port of Martijn Steinrucken's classic shader</p>
+        
+        <div class="control-group">
+            <label>Rain Intensity <span id="val-rain">0.7</span></label>
+            <input type="range" id="rainIntensity" min="0" max="1" step="0.01" value="0.7">
+        </div>
+        
+        <div class="control-group">
+            <label>Fog Density <span id="val-fog">0.6</span></label>
+            <input type="range" id="fogDensity" min="0" max="1" step="0.01" value="0.6">
+        </div>
+        
+        <div class="control-group">
+            <label>Refraction Strength <span id="val-refraction">1.0</span></label>
+            <input type="range" id="refractionStrength" min="0.1" max="2" step="0.01" value="1.0">
+        </div>
+        
+        <div class="control-group">
+            <label>Background Mix <span id="val-mix">1.0</span></label>
+            <input type="range" id="textureMix" min="0" max="1" step="0.01" value="1.0">
+            <div class="mix-labels">
+                <span>Internal Fluid</span>
+                <span>Texture</span>
+            </div>
+        </div>
+        
+        <footer>
+            Modified for WebGL 2.0 by Antigravity
+        </footer>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>
